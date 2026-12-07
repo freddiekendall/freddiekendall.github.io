@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freddie Kendall | Aerospace Engineering Portfolio</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #0284c7;
+            --accent-light: #e0f2fe;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e3a8a 100%);
+            color: white;
+            padding: 4rem 1.5rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.5rem;
+        }
+
+        header .subtitle {
+            font-size: 1.2rem;
+            color: #93c5fd;
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+
+        header p.bio {
+            max-width: 780px;
+            margin: 0 auto 2rem auto;
+            color: #e2e8f0;
+            font-size: 1.05rem;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 0.5rem 1.2rem;
+            border-radius: 999px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Section Headings */
+        section {
+            padding: 3.5rem 0;
+        }
+
+        h2.section-title {
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--border);
+        }
+
+        /* Skills Bar */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 1rem;
+        }
+
+        .skill-tag {
+            background-color: var(--accent-light);
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 0.4rem 0.9rem;
+            border-radius: 6px;
+        }
+
+        /* Project Cards */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-title {
+            font-size: 1.35rem;
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .project-tag {
+            font-size: 0.8rem;
+            background: #f1f5f9;
+            color: var(--text-muted);
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        .project-card ul {
+            margin-left: 1.25rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+        }
+
+        .project-card li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Placeholder for future images / CAD / PDFs */
+        .media-placeholder {
+            background-color: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 8px;
+            padding: 1.25rem;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Education Card */
+        .edu-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .edu-card h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+
+        .edu-card p {
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Freddie Kendall</h1>
+            <div class="subtitle">MEng Aerospace Engineering | University of Sheffield</div>
+            <p class="bio">
+                Aerospace Engineering MEng student with a strong academic background in mathematics, physics, and engineering design. Experienced in collaborative engineering projects spanning aircraft design, rocketry, and drone development, with practical skills in CAD, structural analysis, and technical reporting.
+            </p>
+            <div class="status-badge">
+                Seeking Summer Internship or Year-in-Industry Placement
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Core Competencies -->
+        <section>
+            <h2 class="section-title">Technical Skills & Tools</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Fusion 360 (CAD)</span>
+                <span class="skill-tag">OpenRocket</span>
+                <span class="skill-tag">Betaflight</span>
+                <span class="skill-tag">Structural & Stress Analysis</span>
+                <span class="skill-tag">Design for Manufacture (DFM)</span>
+                <span class="skill-tag">Propulsion & Flight-Time Calculations</span>
+                <span class="skill-tag">Electronics Integration & Soldering</span>
+                <span class="skill-tag">Technical Reporting</span>
+            </div>
+        </section>
+
+        <!-- Engineering Projects -->
+        <section style="padding-top: 0;">
+            <h2 class="section-title">Engineering Projects</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">University Quadcopter Project</h3>
+                        <span class="project-tag">Integration Lead & Structural Design</span>
+                    </div>
+                    <ul>
+                        <li>Led frame and leg support design, applying structural analysis principles, stress distribution, and material constraints to develop and prototype design concepts.</li>
+                        <li>Conducted physical structural tests to evaluate performance and validate design iterations ahead of the manufacturing phase.</li>
+                        <li>Served as Integration Lead, coordinating team communication and engineering decisions, producing five-box project plans to manage milestones and risks, and authoring technical design documentation.</li>
+                    </ul>
+                    <div class="media-placeholder">
+                        <em>Space for CAD renders, stress analysis plots, or prototype test photos</em>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Sheffield Space Initiative Rocketry Team</h3>
+                        <span class="project-tag">Competition Winner • OpenRocket</span>
+                    </div>
+                    <ul>
+                        <li>Member of the Sheffield Space Initiative rocketry team that won the society’s internal competition.</li>
+                        <li>Contributed to structural and aerodynamic design using <strong>OpenRocket</strong> software, supporting the development of key airframe components including fins and the nose cone.</li>
+                        <li>Produced technical reports analysing flight simulation results to justify design parameters and material choices.</li>
+                    </ul>
+                    <div class="media-placeholder">
+                        <em>Space for OpenRocket flight profile graphs, rocket assembly photos, or report PDF link</em>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Personal Drone Design and Assembly</h3>
+                        <span class="project-tag">Propulsion Analysis • Betaflight</span>
+                    </div>
+                    <ul>
+                        <li>Collaborated with a course mate to research and select optimal drone components—including motors, propellers, batteries, and flight controllers—using flight-time calculations and propulsion system analysis.</li>
+                        <li>Assembled the airframe and soldered electronic components, gaining hands-on experience in electrical systems integration.</li>
+                        <li>Configured, tuned, and calibrated the flight controller firmware using <strong>Betaflight</strong>.</li>
+                    </ul>
+                    <div class="media-placeholder">
+                        <em>Space for build photos, wiring schematics, or propulsion calculation breakdown</em>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Round-the-Pole Glider Design Project</h3>
+                        <span class="project-tag">Aircraft Design & Flight Testing</span>
+                    </div>
+                    <ul>
+                        <li>Designed, built, and successfully flew a round-the-pole glider as part of a five-person engineering team.</li>
+                        <li>Contributed to aerodynamic design research, lightweight material selection, project planning, and technical reporting.</li>
+                    </ul>
+                    <div class="media-placeholder">
+                        <em>Space for glider build photos or flight test video link</em>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">CAD and Engineering Drawing Project</h3>
+                        <span class="project-tag">Fusion 360 • Engineering Standards</span>
+                    </div>
+                    <ul>
+                        <li>Produced accurate 3D models and formal 2D engineering drawings using <strong>Fusion 360</strong>.</li>
+                        <li>Developed a strong practical understanding of Design for Manufacture (DFM), geometric dimensioning, tolerances, and technical communication standards.</li>
+                    </ul>
+                    <div class="media-placeholder">
+                        <em>Space for Fusion 360 orthographic drawings or 3D assembly renders</em>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section style="padding-top: 0;">
+            <h2 class="section-title">Education</h2>
+            <div class="edu-card">
+                <div>
+                    <h3>University of Sheffield</h3>
+                    <p>MEng Aerospace Engineering</p>
+                </div>
+                <div class="project-tag" style="font-size: 0.9rem;">2025 – Present</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Freddie Kendall &bull; <a href="https://github.com/freddiekendall" target="_blank">GitHub Profile</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
